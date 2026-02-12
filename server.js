@@ -14,14 +14,8 @@ app.use(express.json());
 
 app.use("/api/certificate", verifyRoutes);
 
-const PORT = process.env.PORT || 5000;
-const HOST = "127.0.0.1"; // localhost
+const PORT = process.env.PORT || 10000;
 
-// app.listen(PORT, HOST, () => {
-//   console.log(`🚀 Verify Service running at: http://${HOST}:${PORT}`);
-// });
-
-app.listen(PORT, HOST, () => {
-  console.log(`🚀 Verify Service running at: http://${HOST}:${PORT}`);
-  console.log(`🌐 Local URL: http://localhost:${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+  console.log("Server running on port", PORT);
 });
